@@ -1,0 +1,27 @@
+body{
+font-family: Arial;
+margin:0;
+background:#fde9e5;
+text-align:center;
+}
+
+header{
+background:#f7d7d0;
+padding:20px;
+}
+
+a{
+margin:10px;
+text-decoration:none;
+color:#5a3525;
+font-weight:bold;
+}
+
+button{
+padding:12px 25px;
+background:#f28f82;
+border:none;
+border-radius:30px;
+color:white;
+cursor:pointer;
+}
